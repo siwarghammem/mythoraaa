@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MYTHORA — A universe for book lovers. Discover stories, find your next obsession, and keep your reading journey alive.">
+  <title>MYTHORA — The universe of book lovers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MYTHORA home"><span class="brand-mark">✦</span><span>MYTHORA</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#discover" data-i18n="discover">Discover</a><a href="#genres" data-i18n="genres">Genres</a><a href="#community" data-i18n="community">Community</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Change theme" title="Change theme">☾</button>
+      <button class="language-btn" id="languageToggle">FR</button>
+      <a class="header-cta" href="#discover" data-i18n="explore">Explore <span>↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span><span data-i18n="eyebrow">A sanctuary for imagination</span></p>
+        <h1 data-i18n="heroTitle">Every story<br>opens a <em>universe.</em></h1>
+        <p class="hero-text" data-i18n="heroText">Step into worlds beyond the ordinary. Discover extraordinary books, collect your favorite stories, and find readers who dream like you.</p>
+        <div class="hero-buttons"><a class="primary-btn" href="#discover" data-i18n="start">Begin your journey <span>↗</span></a><a class="text-link" href="#genres" data-i18n="browse">Browse worlds <span>↓</span></a></div>
+        <div class="hero-note"><span class="tiny-stars">✦ ✧ ✦</span><span data-i18n="note">For the readers who never stop dreaming.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Fantasy book illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">✦</div>
+        <div class="hero-book"><div class="book-spine"></div><div class="cover-symbol">✧</div><div class="cover-title">THE<br>LAST<br><i>STARDUST</i></div><div class="cover-author">A TALE BEYOND TIME</div></div>
+        <div class="floating-card"><span>✧</span><div><small>YOUR NEXT ESCAPE</small><strong> awaits...</strong></div></div>
+        <div class="moon"></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 03</span><span class="line"></span><span data-i18n="scroll">SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section class="section discover-section" id="discover">
+      <div class="section-heading"><div><p class="eyebrow">✦ THE LIBRARY</p><h2 data-i18n="discoverTitle">Find your next <em>obsession.</em></h2></div><p data-i18n="discoverSub">A little magic, a thousand possibilities.</p></div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search books or authors..." aria-label="Search books"><kbd>⌘ K</kbd></label>
+        <select id="sortSelect" aria-label="Sort books"><option value="featured">Featured</option><option value="az">Title A–Z</option><option value="rating">Top rated</option></select>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-filter="All">All stories</button><button class="filter-chip" data-filter="Fantasy">Fantasy</button><button class="filter-chip" data-filter="Romance">Romance</button><button class="filter-chip" data-filter="Mystery">Mystery</button><button class="filter-chip" data-filter="Sci-Fi">Sci-Fi</button><button class="filter-chip" data-filter="Dark Academia">Dark Academia</button>
+        <button class="favorites-filter" id="favoritesFilter">♡ <span data-i18n="favorites">Favorites</span> <b id="favCount">0</b></button>
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No stories found in this universe. Try another search.</p>
+    </section>
+
+    <section class="genre-section" id="genres">
+      <div class="section-heading"><div><p class="eyebrow">✦ CHOOSE YOUR PORTAL</p><h2 data-i18n="genreTitle">What world calls <em>you?</em></h2></div><p data-i18n="genreSub">Follow the feeling. Find the story.</p></div>
+      <div class="genre-grid">
+        <button class="genre-card fantasy" data-genre="Fantasy"><span class="genre-icon">✧</span><span>01</span><strong>Fantasy</strong><small>Magic, dragons & distant realms</small><i>↗</i></button>
+        <button class="genre-card romance" data-genre="Romance"><span class="genre-icon">♡</span><span>02</span><strong>Romance</strong><small>Love written in the stars</small><i>↗</i></button>
+        <button class="genre-card mystery" data-genre="Mystery"><span class="genre-icon">⌕</span><span>03</span><strong>Mystery</strong><small>Secrets waiting to be found</small><i>↗</i></button>
+        <button class="genre-card scifi" data-genre="Sci-Fi"><span class="genre-icon">☄</span><span>04</span><strong>Sci-Fi</strong><small>Beyond the edge of reality</small><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="quote-section" id="community"><div class="quote-mark">“</div><blockquote>Books are a uniquely portable magic.</blockquote><p>— Stephen King</p><div class="quote-stars">✦　✧　✦</div></section>
+
+    <section class="community-section"><div class="community-orb">✧</div><div><p class="eyebrow">✦ THE STORY CONTINUES</p><h2 data-i18n="communityTitle">Your next chapter<br>starts <em>here.</em></h2><p data-i18n="communityText">Save the stories that move you. Build your own little library of worlds.</p><a class="primary-btn" href="#discover" data-i18n="exploreLibrary">Explore the library <span>↗</span></a></div></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span><span>MYTHORA</span></a><p data-i18n="footer">Made for those who live a thousand lives through books.</p><span>© 2026 MYTHORA</span></footer>
+
+  <div class="modal-backdrop" id="bookModal" aria-hidden="true">
+    <div class="book-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-cover" id="modalCover"></div>
+      <div class="modal-info"><p class="eyebrow" id="modalGenre"></p><h2 id="modalTitle"></h2><p class="modal-author" id="modalAuthor"></p><div class="modal-rating" id="modalRating"></div><p id="modalDescription"></p><button class="primary-btn" id="modalFav">♡ Add to favorites</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
